@@ -53,14 +53,14 @@ A continuación se muestran las mediciones y el funcionamiento de las distintas 
 
 ### 1. Fase 1: Medición de Sensores en Interior
 <p align="center">
-  <img src="Imagenes/sensores_interior.png" alt="Medición Sensores Interior" width="600">
+  <img src="Imagenes/sensores_interior.jpeg" alt="Medición Sensores Interior" width="600">
 </p>
 
 ### 3. Fase 2: Control del Personaje con Sensores y Límites GPS
 <p align="center">
-  <img src="Gif/Movimiento" alt="Demostración Control de Personaje" width="600">
+  <img src="Gif/Movimiento.gif" alt="Demostración Control de Personaje" width="600">
 </p>
 
 <p align="center">
-  <img src="Gif/Muerte" alt="Demostración Muerte de Personaje" width="600">
+  <img src="Gif/Muerte.gif" alt="Demostración Muerte de Personaje" width="600">
 </p>
