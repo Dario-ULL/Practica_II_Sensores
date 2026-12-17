@@ -57,10 +57,12 @@ A continuación se muestran las mediciones y el funcionamiento de las distintas 
 </p>
 
 ### 3. Fase 2: Control del Personaje con Sensores y Límites GPS
+#### 1. Movimiento Personaje
 <p align="center">
   <img src="Gif/Movimiento.gif" alt="Demostración Control de Personaje" width="600">
 </p>
 
+#### 2. Muerte Personaje
 <p align="center">
   <img src="Gif/Muerte.gif" alt="Demostración Muerte de Personaje" width="600">
 </p>
